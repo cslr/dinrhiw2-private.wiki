@@ -11,4 +11,5 @@
 * test_data3_ica.sh GETS STUCK
 * test_data3_bfgs.sh
 * test_data3_bayes.sh L-BFGS used instead, gets stuck
-
+* test_data3_nondeep.sh SCRIPT HAS ERRORS
+* 
