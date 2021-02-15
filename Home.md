@@ -1,3 +1,14 @@
 # BUGS / TODO
 
-test_data_bayes.sh and test_data2_bayes.sh DO NOT WORK ANYMORE!
+
+* test_data_bayes.sh and test_data2_bayes.sh DO NOT WORK
+* test_data4_parallel.sh
+* test_data4_plbfgs.sh
+* test_data4_lbfgs.sh
+* test_data_numbers.sh
+* test_data_deep.sh
+* test_data_bfgs.sh
+* test_data3_ica.sh GETS STUCK
+* test_data3_bfgs.sh
+* test_data3_bayes.sh L-BFGS used instead, gets stuck
+
