@@ -12,4 +12,6 @@
 * test_data3_bfgs.sh
 * test_data3_bayes.sh L-BFGS used instead, gets stuck
 * test_data3_nondeep.sh SCRIPT HAS ERRORS
+* test_data3_multimethod.sh
+* test_data3_parallel.sh SCRIPT HAS PROBLEMS
 * 
