@@ -13,4 +13,6 @@
 * test_data3_multimethod.sh
 * test_data3_parallel.sh SCRIPT HAS PROBLEMS
 
+RBM code is broken but compules for now.
+
 GCC v8.* versions don't work because compiler bugs: USE GCC 9.0 or newer version.
