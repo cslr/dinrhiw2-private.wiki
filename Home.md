@@ -1,7 +1,7 @@
 # BUGS / TODO
 
 
-* test_data_bayes.sh and test_data2_bayes.sh DO NOT WORK
+* test_data_bayes.sh and test_data2_bayes.sh DON'T FUNCTION. (FIXED)
 * test_data4_parallel.sh
 * test_data4_plbfgs.sh
 * test_data4_lbfgs.sh
