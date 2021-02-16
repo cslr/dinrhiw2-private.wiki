@@ -3,7 +3,7 @@
 
 * test_data_bayes.sh and test_data2_bayes.sh DON'T FUNCTION. (FIXED)
 * test_data4_parallel.sh (FIXED)
-* test_data4_plbfgs.sh
+* test_data4_plbfgs.sh (FIXED)
 * test_data4_lbfgs.sh
 * test_data_numbers.sh
 * test_data_deep.sh
