@@ -6,9 +6,7 @@
 * test_data4_plbfgs.sh (FIXED)
 * test_data4_lbfgs.sh (FIXED)
 * test_data_numbers.sh (FIXED)
-* test_data_deep.sh
-* test_data_bfgs.sh
-* test_data3_ica.sh GETS STUCK
+* test_data_deep.sh (WORK IN PROGRESS)
 * test_data3_bfgs.sh
 * test_data3_bayes.sh L-BFGS used instead, gets stuck
 * test_data3_nondeep.sh SCRIPT HAS ERRORS
