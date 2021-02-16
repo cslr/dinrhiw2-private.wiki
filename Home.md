@@ -5,7 +5,7 @@
 * test_data4_parallel.sh (FIXED)
 * test_data4_plbfgs.sh (FIXED)
 * test_data4_lbfgs.sh (FIXED)
-* test_data_numbers.sh
+* test_data_numbers.sh (FIXED)
 * test_data_deep.sh
 * test_data_bfgs.sh
 * test_data3_ica.sh GETS STUCK
