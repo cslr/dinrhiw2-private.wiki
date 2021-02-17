@@ -8,7 +8,7 @@
 * test_data_numbers.sh (FIXED)
 * test_data_deep.sh (FIXED)
 * test_data3_bayes.sh (FIXED)
-* test_data3_nondeep.sh SCRIPT HAS ERRORS
+* test_data3_nondeep.sh (FIXED)
 * test_data3_multimethod.sh
 * test_data3_parallel.sh SCRIPT HAS PROBLEMS
 
