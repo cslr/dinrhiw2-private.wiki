@@ -1,6 +1,7 @@
 # BUGS / TODO
 
 * FIXME: residual neural networks are not supported by nnetwork::jacobian() and nnetwork::gradient_value()
+* implement complex valued neural networks code in nntool??
 
 RBM code is broken but computes for now.
 
