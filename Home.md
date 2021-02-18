@@ -3,6 +3,8 @@
 * FIXME: residual neural networks are not supported by nnetwork::gradient_value()
 * implement complex valued neural networks code in nntool??
 
+Deep learning: for simple synthetic test problem neural network can learn problem with 40 layers deep neural network.
+
 RBM code is broken but computes for now.
 
 GCC v8.* versions don't work because compiler bugs: USE GCC 9.0 or newer version.
