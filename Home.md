@@ -3,7 +3,7 @@
 * FIXME: residual neural networks are not supported by nnetwork::gradient_value()
 * implement complex valued neural networks code in nntool??
 
-Deep learning: for simple synthetic test problem neural network can learn problem with 40 layers deep neural network.
+Deep learning: for simple synthetic test problem neural network can learn problem with 40 layers deep neural network in 10 minutes.
 
 RBM code is broken but computes for now.
 
