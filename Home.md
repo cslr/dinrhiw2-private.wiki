@@ -1,7 +1,6 @@
 # BUGS / TODO
 
-* FIXME: residual neural networks are not supported by nnetwork::gradient_value()
-* second jacobian() function not updated/buggy and try 0.1x rectified unit instead 0.01x which should be more closely linear and better optimizable but still non-linear.
+* FIXME nnetwork::gradient_value() still has BUGS and doesn't seem to function correctly.
 * implement complex valued neural networks code in nntool??
 
 Deep learning: for a simple test problem (_test_data_residual.sh_) neural network can learn the problem with 40 layers in 10 minutes (dense residual neural network with leaky rectifier unit non-linearity), 20 layers residual neural network gives perfect results.
