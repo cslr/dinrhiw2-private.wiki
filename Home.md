@@ -1,10 +1,10 @@
 # BUGS / TODO
 
-* there is now support for neural network reinforcement learning (RL) to try to learn in roguelike environments (calls python/minihack package). Improve RL algorithms so that it can learn to play in minihack environments.
+* there is now support for neural network **reinforcement learning** (RL) to try to learn in roguelike environments (calls python/minihack package). Improve RL algorithms so that it can learn to play in minihack environments.
 
-* more support for drop-out code (in RL and L-BFGS and other places)
+* add more support for drop-out code (in RL and L-BFGS and other places)
 
-* test if superresolution code works with a simple regularization (0.5*||w||^2 term) and don't diverge to large numbers.
+* test if **superresolution** code works with a simple regularization (0.5*||w||^2 term) and don't diverge to large numbers.
 
 * RBM code seem to be broken but runs/computes for now.
 
