@@ -4,7 +4,7 @@
 
 * add more support for drop-out code (in RL and L-BFGS and other places)
 
-* test if **superresolution** code works with a simple regularization (0.5*||w||^2 term) and don't diverge to large numbers.
+* test if **superresolution** code works now and research paper has been written. TODO: test R&D hermite polynomials as non-linearities IF they work with superreso numbers. More work to investigate how crypto works with superresolutional neural networks.
 
 * RBM code seem to be broken but runs/computes for now.
 
