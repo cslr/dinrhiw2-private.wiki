@@ -6,7 +6,7 @@
 
 * **superresolution** code works now and research paper has been written. 
 
-TODO: test R&D hermite polynomials as non-linearities IF they work with superreso numbers. More work to investigate how crypto works with superresolutional neural networks.
+TODO: test R&D hermite polynomials as non-linearities IF they work with superreso numbers. More work to investigate how crypto breaking works with superresolutional neural networks.
 
 * RBM code seem to be broken but runs/computes for now.
 
