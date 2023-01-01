@@ -13,3 +13,7 @@ TODO: test R&D hermite polynomials as non-linearities IF they work with superres
 
 Deep learning: for a simple test problem (_test_data_residual.sh_) neural network can learn the problem with 40 layers in 10 minutes (dense residual neural network with leaky rectifier unit non-linearity), 20 layers residual neural network gives perfect results.
 
+## Polynomial arithmetic neural network code (superreso)
+
+Polynomial arithmetic neural network implementation is activated in _nntool_ software in tools directory using **sgrad** command and script (_test_crypto_superreso.sh_).
+
