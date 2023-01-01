@@ -4,7 +4,7 @@
 
 * add more support for drop-out code (in RL and L-BFGS and other places)
 
-* **superresolution** code works now and research paper has been written. 
+* **superresolution** code works now and research paper has been written. (sgrad and polyneuro3.pdf is a draft paper)
 
 TODO: test R&D hermite polynomials as non-linearities IF they work with superreso numbers. More work to investigate how crypto breaking works with superresolutional neural networks.
 
