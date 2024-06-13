@@ -8,7 +8,7 @@
 
 * **superresolution** code works now and research paper has been written. (sgrad and polyneuro3.pdf is a draft paper)
 
-[[src/reinforcement/cartpola2-score.png]]
+![](src/reinforcement/cartpole2-score.png)
 
 TODO: test R&D hermite polynomials as non-linearities IF they work with superreso numbers. More work to investigate how crypto breaking works with superresolutional neural networks.
 
