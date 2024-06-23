@@ -4,6 +4,8 @@
 
 * RIFL_abstract2 (continuos actions and states): CartPole2 learning now works correctly and learns the problem. (TODO: try to learn more complex cart pole up-swing problem instead)
 
+* **TODO**: implement sparse underdetermined ICA for separating EEG signal components in resonanz/whiteice
+
 * there is now support for neural network **reinforcement learning** (RL) to try to learn in roguelike environments (calls python/minihack package). Improve RL algorithms so that it can learn to play in minihack environments. (minihack environment seems to be broken?)
 
 * add more support for drop-out code (in RL and other places)
